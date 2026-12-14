@@ -33,23 +33,32 @@ combos {
         key-positions = <19 21>;
     };
 
-    // 20 + 31 = mo 3
-    MO_3 {
-        bindings = <&mo 3>;
-        key-positions = <20 31>;
-    };
-
-    // 7 + 8 = Alt + Left
+    // 32 + 33 = Alt + Left
     alt_left {
         bindings = <&kp LA(LEFT)>;
-        key-positions = <7 8>;
+        key-positions = <31 32>;
     };
 
-    // 8 + 9 = Alt + Right
+    // 33 + 34 = Alt + Right
     alt_right {
         bindings = <&kp LA(RIGHT)>;
-        key-positions = <8 9>;
+        key-positions = <32 33>;
     };
+
+    tab {
+           bindings = <&kp TAB>;
+            key-positions = <15 16>;
+      };
+
+    shift_tab {
+           bindings = <&kp LS(TAB)>;
+           key-positions = <14 15>;
+      };
+
+    Esc {
+           bindings = <&kp ESC>;
+           key-positions = <27 28>;
+      };
 };
 
     macros {
